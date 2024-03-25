@@ -1,8 +1,5 @@
->active wiki 
+bottle-note 프로젝트의 위키문서입니다.
 
-this wiki is write for bottle-note project develoment
-
-This wiki contains the following pages:
-* [Introduction](https://github.com/bottle-note/bottle-note-api-server/wiki/Introduction) - here
-* [Getting Started](https://github.com/JetBrains/Exposed/wiki/Getting-Started)
+### 개요
+* [ GlobalResponse Data 전역응답객체 ](https://github.com/JetBrains/Exposed/wiki/Getting-Started)
 * [Database and DataSource](https://github.com/JetBrains/Exposed/wiki/Database-and-DataSource)
