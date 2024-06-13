@@ -1,3 +1,7 @@
+## ER Diagram
+
+- [ ER Diagram ](https://github.com/bottle-note/bottle-note-api-server/wiki/erd)
+
 ## 전역 환경설정
 
 - [전역 예외 처리 ](https://github.com/bottle-note/bottle-note-api-server/wiki/전역예외처리)
