@@ -3,7 +3,7 @@
 
 ## 전역 환경설정
 
-- [전역 예외 처리 ](https://github.com/bottle-note/bottle-note-api-server/wiki/global-exception-guid.md)
+- [전역 예외 처리 ](https://github.com/bottle-note/bottle-note-api-server/wiki/global-exception-guid)
 
 ## 용어사전
  
