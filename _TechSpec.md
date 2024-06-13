@@ -1,0 +1,33 @@
+#### 알코올
+
+- [알코올 상세 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/detail-alcohol)
+- [인기 알코올 검색](https://github.com/bottle-note/bottle-note-api-server/wiki/search-popular)
+- [알코올 검색](https://github.com/bottle-note/bottle-note-api-server/wiki/search-alcohols)
+
+#### 공통
+
+- [이미지 업로드](https://github.com/bottle-note/bottle-note-api-server/wiki/image-upload)
+- [지역 API](https://github.com/bottle-note/bottle-note-api-server/wiki/region_api)
+
+#### 팔로우
+
+- [팔로우 기술 스펙](https://github.com/bottle-note/bottle-note-api-server/wiki/follow-tec-spec)
+
+#### 별점
+
+- [별점 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/별점목록조회)
+
+#### 리뷰
+
+- [내 리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/my-review-read-techspec)
+- [리뷰 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/review-create-techspec)
+- [리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/review-read-techspec)
+
+#### 지원
+
+- [사용자 신고](https://github.com/bottle-note/bottle-note-api-server/wiki/user_report)
+
+#### 사용자
+
+- [사용자 기술 스펙](https://github.com/bottle-note/bottle-note-api-server/wiki/user-tech-spec)
+- [사용자 닉네임 변경](https://github.com/bottle-note/bottle-note-api-server/wiki/user_nickname_change)
