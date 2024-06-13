@@ -83,7 +83,11 @@ class CustomService {
 
 만약 User에 관련된 예외를 처리하고 싶다면 UserException 클래스를 만들어서 AbstractCustomException를 상속받아 구현하면 됩니다.
 
-![image](https://github.com/bottle-note/bottle-note-api-server/assets/75371249/0caf1bab-927a-4c8a-91de-e763bec12323)
+
+![img](https://github.com/bottle-note/bottle-note-api-server/assets/75371249/935efaf7-0bd8-4f03-9745-74d32b48d1c7)
+
+
+
 
 ```java
 public enum UserExceptionCode implements ExceptionCode
