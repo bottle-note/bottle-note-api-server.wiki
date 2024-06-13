@@ -7,6 +7,12 @@
 - [위스키 용어 사전](https://github.com/bottle-note/bottle-note-api-server/wiki/위스키-용어사전)
 - [이미지 업로드 용어 사전](https://github.com/bottle-note/bottle-note-api-server/wiki/이미지-업로드-용어사전)
 
-## 기술 
+## 가이드
+
+### 작성
+
+- [Rest Docs 작성  가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/RestDocs-작성-가이드)
+
+### 설계
 
 - [JPA 엔티티 설계 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/JPA-엔티티-설계)
