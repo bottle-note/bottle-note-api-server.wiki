@@ -83,7 +83,7 @@ class CustomService {
 
 만약 User에 관련된 예외를 처리하고 싶다면 UserException 클래스를 만들어서 AbstractCustomException를 상속받아 구현하면 됩니다.
 
-![img.png](img.png)
+![img.png](resource/img.png)
 
 ```java
 public enum UserExceptionCode implements ExceptionCode
@@ -103,4 +103,3 @@ class UserService {
     }
 }
 ```
-
