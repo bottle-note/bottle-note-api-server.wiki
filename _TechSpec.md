@@ -37,4 +37,4 @@
 
 #### 알림
 
-- [사용자 알림 이벤트](https://github.com/bottle-note/bottle-note-api-server/wiki/사용자 알림 이벤트)
+- [사용자 알림 이벤트](https://github.com/bottle-note/bottle-note-api-server/wiki/사용자_알림_이벤트)
