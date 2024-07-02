@@ -1,3 +1,8 @@
+
+### 테크 스펙
+
+- [테크 스펙](https://github.com/bottle-note/bottle-note-api-server/wiki/_TechSpec)
+
 ## ER Diagram
 
 - [ ER Diagram ](https://github.com/bottle-note/bottle-note-api-server/wiki/erd)
@@ -23,6 +28,3 @@
 - [JPA 엔티티 설계 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/JPA-엔티티-설계)
 - [시큐리티 CORS 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/시큐리티-CORS-가이드)
 
-### 테크 스펙
-
-- [테크 스펙](https://github.com/bottle-note/bottle-note-api-server/wiki/_TechSpec)
