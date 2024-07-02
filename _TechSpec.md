@@ -35,3 +35,6 @@
 - [사용자 닉네임 변경](https://github.com/bottle-note/bottle-note-api-server/wiki/user_nickname_change)
 - [사용자 프로필 이미지 변경](https://github.com/bottle-note/bottle-note-api-server/wiki/user_profileImages_change)
 
+#### 알림
+
+- [사용자 알림 이벤트](https://github.com/bottle-note/bottle-note-api-server/wiki/사용자 알림 이벤트)
