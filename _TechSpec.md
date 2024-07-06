@@ -25,6 +25,11 @@
 - [리뷰 수정](https://github.com/bottle-note/bottle-note-api-server/wiki/review-modify-techspec)
 - [리뷰 삭제](https://github.com/bottle-note/bottle-note-api-server/wiki/review-delete-techspec)
 
+#### 리뷰 댓글
+
+- [리뷰 댓글 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/신규_리뷰_댓글_등록)
+- [리뷰_댓글_목록_조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_댓글_목록_조회)
+
 #### 지원
 
 - [사용자 신고](https://github.com/bottle-note/bottle-note-api-server/wiki/user_report)
