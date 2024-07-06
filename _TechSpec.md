@@ -29,6 +29,7 @@
 
 - [리뷰 댓글 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/신규_리뷰_댓글_등록)
 - [리뷰 댓글 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_댓글_목록_조회)
+- [리뷰 대댓글 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_대댓글_목록_조회)
 
 #### 지원
 
