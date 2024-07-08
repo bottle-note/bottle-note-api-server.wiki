@@ -21,7 +21,7 @@
 
 - [리뷰 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/신규_리뷰_작성)
 - [리뷰 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_목록_조회)
-- [리뷰 상세 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_상세_조)
+- [리뷰 상세 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_상세_조회)
 - [내가 작성한 리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/내가_작성한_리뷰_조회)
 - [리뷰 수정](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_수정)
 - [리뷰 삭제](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_삭제)
