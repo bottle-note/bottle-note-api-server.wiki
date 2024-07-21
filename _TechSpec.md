@@ -19,11 +19,18 @@
 
 #### 리뷰
 
-- [내 리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/my-review-read-techspec)
-- [리뷰 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/review-create-techspec)
-- [리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/review-read-techspec)
-- [리뷰 수정](https://github.com/bottle-note/bottle-note-api-server/wiki/review-modify-techspec)
-- [리뷰 삭제](https://github.com/bottle-note/bottle-note-api-server/wiki/review-delete-techspec)
+- [리뷰 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/신규_리뷰_작성)
+- [리뷰 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_목록_조회)
+- [리뷰 상세 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_상세_조회)
+- [내가 작성한 리뷰 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/내가_작성한_리뷰_조회)
+- [리뷰 수정](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_수정)
+- [리뷰 삭제](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_삭제)
+
+#### 리뷰 댓글
+
+- [리뷰 댓글 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/신규_리뷰_댓글_등록)
+- [리뷰 댓글 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_댓글_목록_조회)
+- [리뷰 대댓글 목록 조회](https://github.com/bottle-note/bottle-note-api-server/wiki/리뷰_대댓글_목록_조회)
 
 #### 지원
 
@@ -36,3 +43,6 @@
 - [사용자 프로필 이미지 변경](
 - [사용자 프로필 이미지 변경](https://github.com/bottle-note/bottle-note-api-server/wiki/user_profileImages_change)
 
+#### 알림
+
+- [사용자 알림 이벤트](https://github.com/bottle-note/bottle-note-api-server/wiki/사용자_알림_이벤트)
