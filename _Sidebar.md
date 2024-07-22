@@ -1,4 +1,3 @@
-
 ### 테크 스펙
 
 - [테크 스펙](https://github.com/bottle-note/bottle-note-api-server/wiki/_TechSpec)
@@ -27,3 +26,4 @@
 
 - [JPA 엔티티 설계 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/JPA-엔티티-설계)
 - [시큐리티 CORS 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/시큐리티-CORS-가이드)
+- [테스트 display 네임 작성 가이드](https://github.com/bottle-note/bottle-note-api-server/wiki/테스트_명칭)
