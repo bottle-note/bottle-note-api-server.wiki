@@ -35,6 +35,7 @@
 #### 지원
 
 - [사용자 신고](https://github.com/bottle-note/bottle-note-api-server/wiki/user_report)
+- [문의글 작성](https://github.com/bottle-note/bottle-note-api-server/wiki/문의글_작성)
 
 #### 사용자
 
