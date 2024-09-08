@@ -49,3 +49,7 @@
 #### 알림
 
 - [사용자 알림 이벤트](https://github.com/bottle-note/bottle-note-api-server/wiki/사용자_알림_이벤트)
+
+#### 히스토리 이벤트 발행
+
+- [히스토리 이벤트 발행](https://github.com/bottle-note/bottle-note-api-server/wiki/user_my_history_event_publish_tecspec)
